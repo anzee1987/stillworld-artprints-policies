@@ -54,8 +54,7 @@ We may update this policy from time to time to reflect changes in our practices 
 
 ## 10. Contact
 
-For questions about this policy, you can reach StillWorldArtPrints via our Etsy shop:
-https://www.etsy.com/shop/StillWorldArtPrints
+For any questions regarding this privacy policy, please contact us at: aneeshv1987@gmail.com
 
 ---
 
