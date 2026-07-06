@@ -1,6 +1,6 @@
 # Privacy Policy — StillWorldArtPrints
 
-**Last updated:** June 2026
+**Last updated:** July 2026
 
 This Privacy Policy explains how StillWorldArtPrints ("we," "us," "our") handles information in connection with our online presence, including our Etsy shop (TheImageStudio) and our Pinterest account (@StillWorldArtPrints).
 
